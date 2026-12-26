@@ -3,7 +3,7 @@
 
 package:
   name: r-adjustedcurves
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8d7a6f04102613c6a42249aba28c789fb8ca23ae55db5d568836934df981e96f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
